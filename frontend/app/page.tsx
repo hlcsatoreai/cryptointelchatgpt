@@ -1,0 +1,1 @@
+export default function Home(){return (<main style={{minHeight:'100vh',padding:24}}><h1 style={{fontSize:24,fontWeight:700}}>Crypto Intelligence PRO</h1><p style={{color:'#aaa',marginTop:10}}>Apri la dashboard: <a href='/dashboard' style={{color:'#6ee7b7'}}>/dashboard</a></p></main>)}
